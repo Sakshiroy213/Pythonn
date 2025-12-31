@@ -1,0 +1,5 @@
+t=(1,2,3,4,'apple')
+print(type(t))
+print(t)
+# print([1:3])
+# print(t.__add__34)
